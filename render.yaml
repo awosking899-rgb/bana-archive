@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: bana-archive
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: ARCHIVE_PASSWORD
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true

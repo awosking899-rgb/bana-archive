@@ -1,0 +1,8 @@
+{
+  "name": "bana-archive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private interactive 3D-inspired museum for BANA ARCHIVE",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
